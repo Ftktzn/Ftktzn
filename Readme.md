@@ -1,3 +1,8 @@
-<img width="825" height="521" alt="image" src="https://github.com/user-attachments/assets/bf016bb9-cd33-4397-9dd1-99b6fbe74771" />
-Elegí NAT porque necesito poder conectarme a internet desde mi VM, para realizar descargas y busquedas asumiendo los riesgos en las descargas y busquedas que realizo. A esta VM pretendo utilizar para capture the flag en entornos de Linux 
-<img width="1904" height="1029" alt="image" src="https://github.com/user-attachments/assets/a9687447-0520-4285-8e60-81b6c97c5823" />
+Red: Utilizo como configuración de red "Red Interna" para que mi VM sea un entorno completamente aislado tanto de internet como de mi red local.
+<img width="816" height="518" alt="image" src="https://github.com/user-attachments/assets/fec9c720-16cf-4438-88c5-dd380f665a6e" />
+Snapshot:
+<img width="1910" height="1034" alt="image" src="https://github.com/user-attachments/assets/e5bef48e-2c51-4f21-ae1d-19dcabfd70ed" />
+Información general de la VM:
+<img width="1772" height="745" alt="image" src="https://github.com/user-attachments/assets/dfd5cb7d-9f78-43e6-9158-0b1c9bd29f3a" />
+
+
