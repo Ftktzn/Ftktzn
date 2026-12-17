@@ -1,3 +1,5 @@
+Instalacion VM - CoderHouse
+ 
  Utilizo como configuración inicial de red "Red Interna" para que mi VM sea un entorno completamente aislado tanto de internet como de mi red local, evitando asi cualquier tipo de vulnerabilidad ante las amenazas externas y preservando la seguridad absoluta del sistema y el entorno.
 
 <img width="816" height="518" alt="image" src="https://github.com/user-attachments/assets/fec9c720-16cf-4438-88c5-dd380f665a6e" />
